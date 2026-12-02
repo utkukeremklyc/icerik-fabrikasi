@@ -1,0 +1,17 @@
+{
+  "description": "icerik/ klasörüne yazılan video dosyalarını formata, süreye ve hashtag kurallarına göre denetler.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/scripts/icerik_kontrol.py\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

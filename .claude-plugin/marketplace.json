@@ -1,0 +1,16 @@
+{
+  "name": "icerik-fabrikasi",
+  "owner": {
+    "name": "utkukeremklyc"
+  },
+  "metadata": {
+    "description": "Türkçe kısa video içerik üretimi için Claude Code plugin'leri."
+  },
+  "plugins": [
+    {
+      "name": "icerik-fabrikasi",
+      "source": "./",
+      "description": "Türkçe kısa video içerik fabrikası: araştırmacı, senarist ve editör ajanları ile senaryo, açıklama, hashtag ve haftalık takvim üretimi."
+    }
+  ]
+}

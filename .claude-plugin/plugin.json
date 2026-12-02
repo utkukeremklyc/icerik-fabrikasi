@@ -1,0 +1,10 @@
+{
+  "name": "icerik-fabrikasi",
+  "version": "0.1.0",
+  "description": "Türkçe kısa video içerik fabrikası: trend araştırması, senaryo, açıklama, hashtag ve haftalık içerik takvimi üreten ajanlar, skill'ler ve kalite kontrol hook'u.",
+  "author": {
+    "name": "utkukeremklyc"
+  },
+  "license": "MIT",
+  "keywords": ["tiktok", "reels", "shorts", "icerik", "sosyal-medya", "turkce"]
+}
